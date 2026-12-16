@@ -29,4 +29,5 @@ Functional verification using a Verilog testbench.
 
 and stimulated in the EDA playground using free Commercial Stimulator tool
 here is the practiced link: https://www.edaplayground.com/x/VutR
+ the output and analyze the waveform through the stimulation
 
